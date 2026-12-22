@@ -1,0 +1,7 @@
+ID_Driver,Modalidade,Disponibilidade
+DRV-01,Van,Livre
+DRV-02,Fiorino,Livre
+DRV-03,Van,Em rota
+DRV-04,VUC,Livre
+DRV-05,Van,Em rota
+DRV-06,VUC,Indisponivel

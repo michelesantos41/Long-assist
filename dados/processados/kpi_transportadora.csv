@@ -1,0 +1,4 @@
+Transportadora,Pacotes,Entregue,Entrega_No_Prazo,Prazo_Vencido,SLA_Cumprido,Entrega_Atrasada,Pendente,Pendente_Atrasado,Avariado,Extraviado,Devolvido,Alerta_GPS,Frete_BRL,Frete_Entregues_BRL,Perda_Mercadoria_BRL,Custo_Reenvio_BRL,Impacto_Estimado_BRL,Lead_Time_Medio_Dias,OTD_Pct,SLA_Vencidos_Pct,Avaria_Pct,Extravio_Pct,Devolucao_Pct,Alerta_GPS_Pct_Entregues,Frete_Medio_Pacote_BRL,Frete_Medio_Entregue_BRL
+TRP-A,2199,2091,1937,2169,1935,154,31,3,22,17,38,58,67354.66,64046.63,21221.2,1198.39,22419.59,2.24,92.64,89.21,1.0,0.77,1.73,2.77,30.63,30.63
+TRP-B,1779,1688,1443,1758,1438,245,19,3,33,12,27,52,54458.91,51701.86,21150.71,1306.03,22456.74,2.51,85.49,81.8,1.85,0.67,1.52,3.08,30.61,30.63
+TRP-C,1022,973,766,1010,765,207,14,3,16,9,10,25,31126.57,29607.68,9337.89,820.56,10158.45,2.62,78.73,75.74,1.57,0.88,0.98,2.57,30.46,30.43

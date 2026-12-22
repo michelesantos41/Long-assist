@@ -1,0 +1,7 @@
+ID_Doca,Status,ID_Carreta,Previsao_Liberacao_HHMM,Tempo_Descarga_Referencia_Min
+D03,Liberada,,,45
+D07,Liberada,,,45
+D01,Ocupada,C-188,15:00,45
+D02,Ocupada,C-193,15:10,45
+D05,Ocupada,C-197,15:20,45
+D04,Manutencao,,,45

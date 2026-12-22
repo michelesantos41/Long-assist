@@ -1,0 +1,2 @@
+Escopo,Pacotes,Entregue,Entrega_No_Prazo,Prazo_Vencido,SLA_Cumprido,Entrega_Atrasada,Pendente,Pendente_Atrasado,Avariado,Extraviado,Devolvido,Alerta_GPS,Frete_BRL,Frete_Entregues_BRL,Perda_Mercadoria_BRL,Custo_Reenvio_BRL,Impacto_Estimado_BRL,Lead_Time_Medio_Dias,OTD_Pct,SLA_Vencidos_Pct,Avaria_Pct,Extravio_Pct,Devolucao_Pct,Alerta_GPS_Pct_Entregues,Frete_Medio_Pacote_BRL,Frete_Medio_Entregue_BRL
+Total,5000,4752,4146,4937,4138,606,64,9,71,38,75,135,152940.14,145356.17,51709.8,3324.98,55034.78,2.41,87.25,83.82,1.42,0.76,1.5,2.84,30.59,30.59
